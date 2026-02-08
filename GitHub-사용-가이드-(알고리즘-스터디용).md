@@ -15,14 +15,14 @@
 
 ## 📁 폴더 구조
 
-Algorithm-Study/
-├── Week01_DAT/
-│ ├── BOJ_XXXX_본인 이름.cpp.cpp
-│ ├── BOJ_XXXX_본인 이름.cpp.cpp
-│ ├── BOJ_XXXX_본인 이름.cpp.cpp
-├── Week02_String/
-├── Week03_Sort/
-└── README.md
+Algorithm-Study/<br>
+├── Week01_DAT/<br>
+│ ├── BOJ_XXXX_본인 이름.cpp.cpp<br>
+│ ├── BOJ_XXXX_본인 이름.cpp.cpp<br>
+│ ├── BOJ_XXXX_본인 이름.cpp.cpp<br>
+├── Week02_String/<br>
+├── Week03_Sort/<br>
+└── README.md<br>
 
 ---
 
