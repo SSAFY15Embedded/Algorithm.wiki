@@ -17,9 +17,9 @@
 
 Algorithm-Study/<br>
 ├── Week01_DAT/<br>
- │ ├── BOJ_XXXX_본인 이름.cpp.cpp<br>
- │ ├── BOJ_XXXX_본인 이름.cpp.cpp<br>
- │ ├── BOJ_XXXX_본인 이름.cpp.cpp<br>
+│ ├── BOJ_XXXX_본인 이름.cpp<br>
+│ ├── BOJ_XXXX_본인 이름.cpp<br>
+│ ├── BOJ_XXXX_본인 이름.cpp<br>
 ├── Week02_String/<br>
 ├── Week03_Sort/<br>
 └── README.md<br>
